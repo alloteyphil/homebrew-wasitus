@@ -5,21 +5,21 @@
 class Wasitus < Formula
   desc "Was it us? Incident timeline and evidence-based verdict CLI"
   homepage "https://github.com/alloteyphil/wasitus"
-  version "0.3.0"
+  version "0.3.1"
   license "Apache-2.0"
 
   on_macos do
     if Hardware::CPU.intel?
-      url "https://github.com/alloteyphil/wasitus/releases/download/v0.3.0/wasitus_0.3.0_darwin_amd64.tar.gz"
-      sha256 "d50d0578561bd82859f05fe5392ad62525974fa89cb7e2ab612d63876ac22688"
+      url "https://github.com/alloteyphil/wasitus/releases/download/v0.3.1/wasitus_0.3.1_darwin_amd64.tar.gz"
+      sha256 "75c53c3e472348e49feb01b57b8e5cfc760fc9e466e5be3d1942014bdf5bac1b"
 
       define_method(:install) do
         bin.install "wasitus"
       end
     end
     if Hardware::CPU.arm?
-      url "https://github.com/alloteyphil/wasitus/releases/download/v0.3.0/wasitus_0.3.0_darwin_arm64.tar.gz"
-      sha256 "2e201be0edfb8501afe9dca2bac20b1078111af4306c3187c81245fa6d7ccedc"
+      url "https://github.com/alloteyphil/wasitus/releases/download/v0.3.1/wasitus_0.3.1_darwin_arm64.tar.gz"
+      sha256 "9dbeabc29dab185f1e87c39a1af85727336d3e8d9478c52e34ee2e419ab9773e"
 
       define_method(:install) do
         bin.install "wasitus"
@@ -29,15 +29,15 @@ class Wasitus < Formula
 
   on_linux do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://github.com/alloteyphil/wasitus/releases/download/v0.3.0/wasitus_0.3.0_linux_amd64.tar.gz"
-      sha256 "2820c942f0c42a77eb82f7b0a44be26b7f3a82e7f997188636723dc73d432483"
+      url "https://github.com/alloteyphil/wasitus/releases/download/v0.3.1/wasitus_0.3.1_linux_amd64.tar.gz"
+      sha256 "4f9582105a062fd6aaef0b7ca0bb143bd842ce8ffdc085adaaf38136cc5e068a"
       define_method(:install) do
         bin.install "wasitus"
       end
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://github.com/alloteyphil/wasitus/releases/download/v0.3.0/wasitus_0.3.0_linux_arm64.tar.gz"
-      sha256 "e70c7d6212345657e9445d83fdd6353420bfbc2df56d5de03a95635e26928a06"
+      url "https://github.com/alloteyphil/wasitus/releases/download/v0.3.1/wasitus_0.3.1_linux_arm64.tar.gz"
+      sha256 "43aee3995d0bddfef05509fa4aac922afc30f43eb4494aae274899eff6a99392"
       define_method(:install) do
         bin.install "wasitus"
       end
